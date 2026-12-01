@@ -113,7 +113,7 @@ onMounted(() => {
   align-items: center;
 }
 .back-link {
-  color: #42b983;
+  color: #4b5563;
   text-decoration: none;
   font-weight: 600;
 }
@@ -130,9 +130,9 @@ onMounted(() => {
   cursor: pointer;
 }
 .filters button.active {
-  background: #42b983;
+  background: #4b5563;
   color: #fff;
-  border-color: #42b983;
+  border-color: #4b5563;
 }
 .courses-grid {
   display: grid;

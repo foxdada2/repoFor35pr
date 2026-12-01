@@ -56,7 +56,7 @@ provide("course", course);
 .back-link {
   display: inline-block;
   margin-bottom: 1rem;
-  color: #42b983;
+  color: #4b5563;
   text-decoration: none;
   font-weight: 600;
 }
@@ -74,7 +74,7 @@ provide("course", course);
   border-radius: 4px;
 }
 .tab-link.active {
-  background: #42b983;
+  background: #4b5563;
   color: #fff;
 }
 .tab-panel {
@@ -93,7 +93,7 @@ provide("course", course);
   display: inline-block;
   margin-top: 0.75rem;
   padding: 0.5rem 1rem;
-  background: #42b983;
+  background: #4b5563;
   color: #fff;
   text-decoration: none;
   border-radius: 4px;

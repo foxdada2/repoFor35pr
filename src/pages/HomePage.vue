@@ -21,13 +21,13 @@
 }
 .nav-link {
   padding: 0.6rem 1.2rem;
-  background: #42b983;
+  background: #4b5563;
   color: #fff;
   text-decoration: none;
   border-radius: 6px;
   font-weight: 600;
 }
 .nav-link:hover {
-  background: #36986c;
+  background: #4b5563;
 }
 </style>
