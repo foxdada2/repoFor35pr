@@ -1,7 +1,6 @@
 <template>
   <div class="page">
-    <h1>Главная — Каталог курсов</h1>
-    <p>Учебное приложение на Vue 3 и Vue Router.</p>
+    <h1>Курсы пр35 часть 2 Канашевич</h1>
     <nav class="nav">
       <RouterLink to="/courses" class="nav-link">Каталог курсов</RouterLink>
       <RouterLink to="/dashboard" class="nav-link">Личный кабинет</RouterLink>
